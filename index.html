@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de Privacidade do aplicativo Amanda para Discord.">
+  <title>Política de Privacidade — Amanda</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, Segoe UI, sans-serif; color: #20232a; background: #f4f6fb; }
+    body { margin: 0; line-height: 1.65; }
+    main { max-width: 850px; margin: 40px auto; padding: 36px; background: #fff; border-radius: 16px; box-shadow: 0 8px 32px #1b2a4414; }
+    h1, h2 { line-height: 1.25; color: #25265e; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 32px; font-size: 1.25rem; }
+    .draft { padding: 16px 18px; border-left: 5px solid #d89000; background: #fff7df; border-radius: 8px; }
+    .meta { color: #596273; }
+    a { color: #3949ab; }
+    code { overflow-wrap: anywhere; }
+    @media (max-width: 600px) { main { margin: 0; padding: 24px 18px; border-radius: 0; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade</h1>
+  <p class="meta">Última atualização: 8 de dezembro de 2026</p>
+
+  <p class="draft"><strong>Amanda</strong>, um projeto gratuito que visa oferecer configurações básicas para servidores do Discord.</p>
+
+  <h2>1. Quem é responsável pelos dados</h2>
+  <p>O responsável pelo aplicativo Amanda é <strong>Gabriel Silveira Guimarães</strong>, que pode ser contatado pelo endereço <strong>gabrielsilveira1300@gmail.com</strong>.</p>
+
+  <h2>2. Dados tratados</h2>
+  <p>Conforme os recursos habilitados pelos administradores dos servidores, o Amanda pode tratar:</p>
+  <ul>
+    <li>Identificadores do Discord de usuários, servidores, canais e cargos; nomes de usuário, nomes de exibição e imagens de perfil quando necessários para apresentar recursos;</li>
+    <li>Dados de funcionamento e configuração do servidor, como cargos, canais, preferências e ações administrativas;</li>
+    <li>Dados dos recursos de rank, como mensagens e tempo em voz contabilizados, saldo de rubis, patente, prestígio e progresso;</li>
+    <li>Registros relacionados a moderação, tickets e ferramentas administrativas, como identificadores, ações, datas e motivos informados;</li>
+    <li>Conteúdo de mensagens nos canais em que o administrador habilitou os logs de mensagens, inclusive conteúdo enviado, editado ou excluído;</li>
+    <li>Legendas, comentários, identificadores de autores e datas de publicações enviadas aos canais configurados para o recurso social do Amanda, além de referências às mídias utilizadas nesse recurso.</li>
+  </ul>
+
+  <h2>3. Para que os dados são usados</h2>
+  <p>Os dados são usados para executar os recursos solicitados pelos servidores: enviar boas-vindas, administrar cargos e patentes, calcular estatísticas e rubis, operar ferramentas de moderação e tickets, gerar logs configurados pelos administradores e exibir publicações e comentários do recurso social. O Amanda não solicita nem usa a intenção de presença do Discord.</p>
+
+  <h2>4. Onde os dados ficam e com quem são tratados</h2>
+  <p>O Amanda usa a API e a plataforma do Discord para receber eventos e executar comandos. Dados de rank e estatísticas são armazenados em uma base MongoDB. Configurações e dados do recurso social também podem ser gravados em arquivos JSON no ambiente que hospeda o aplicativo. Registros de mensagens são enviados aos canais de logs escolhidos pelo administrador e permanecem sujeitos às configurações e controles daquele servidor no Discord.</p>
+  <p>Provedor e região da hospedagem do aplicativo: <strong><a href="https://discloud.com/">Discloud</a></strong>.</p>
+  <p>Provedor e região da hospedagem do MongoDB: <strong><a href="https://www.mongodb.com/">MongoDB</a></strong>.</p>
+  <p>O código atual não encaminha esses dados para treinamento de modelos de inteligência artificial.</p>
+
+  <h2>5. Prazo de conservação</h2>
+  <p>O código atual não aplica um prazo geral automático para apagar os dados. Estatísticas, dados de rank e configurações podem permanecer armazenados até serem removidos pelo operador. Publicações e comentários do recurso social permanecem nos arquivos do aplicativo enquanto seus registros existirem. Os logs enviados a canais do Discord permanecem de acordo com a administração e a retenção desses canais.</p>
+  <p>O operador deve revisar periodicamente esses dados e removê-los quando não forem mais necessários, respeitando eventuais obrigações legais aplicáveis.</p>
+
+  <h2>6. Controles disponíveis</h2>
+  <p>Administradores podem configurar os recursos por servidor e desativar categorias de logs. No código atual, não há uma opção geral para cada usuário recusar individualmente o registro de mensagens habilitado pelo administrador. As preferências de notificações do recurso social controlam o recebimento de notificações; elas não impedem, por si só, o registro de publicações ou comentários enviados ao recurso.</p>
+
+  <h2>7. Solicitações sobre dados pessoais</h2>
+  <p>Para perguntar quais dados são tratados ou solicitar acesso, correção ou exclusão quando aplicável, escreva para <strong>gabrielsilveira1300@gmail.com</strong> e informe seu identificador do Discord e o servidor relacionado. O operador poderá pedir informações suficientes para confirmar a solicitação. Os pedidos serão analisados conforme a legislação aplicável e os dados que ainda sejam necessários para operar os recursos ou cumprir obrigações legais.</p>
+
+  <h2>8. Segurança</h2>
+  <p>O operador deve restringir o acesso às credenciais, à base de dados e aos arquivos do aplicativo às pessoas autorizadas e manter medidas de segurança adequadas ao ambiente utilizado.</p>
+
+  <h2>9. Alterações nesta política</h2>
+  <p>Esta política poderá ser atualizada quando os recursos, os dados tratados, os provedores ou os prazos de conservação mudarem. A versão vigente será publicada neste endereço, com a data de atualização.</p>
+
+  <h2>10. Informações adicionais</h2>
+  <p>O uso do Amanda ocorre dentro do Discord e está sujeito também aos <a href="https://discord.com/terms">Termos do Discord</a> e à <a href="https://discord.com/privacy">Política de Privacidade do Discord</a>. Para informações sobre direitos de titulares no Brasil, consulte a <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares">ANPD</a>.</p>
+</main>
+</body>
+</html>
